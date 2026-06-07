@@ -1,4 +1,4 @@
-# AI-powered-E-Learning-platform-with-Yoga-Mind-games-mobile-application-
+# AI-POWERED-E-LEARNING- PLATFORM-WITH-YOGA-MIND-GAMES-MOBILE-APPLICATION
 
 AI-Powered E-Learning, Yoga & Mind Games Mobile Application
 
